@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+server/.env
+
+# Keep the uploads folder, but do not commit uploaded medical documents.
+uploads/*
+!uploads/.gitkeep
